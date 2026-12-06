@@ -1371,7 +1371,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
               <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#164287] leading-tight">
 
-                Vaidik Pre-School Wing
+                Our Pre-School Wing
 
               </h2>
 
@@ -1437,7 +1437,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
                   id="preschool-explore-btn"
 
-                  href="https\://eurostarschool.edu.np/"
+                  href="https://eurostarschool.edu.np/"
 
                   target="_blank"
 
