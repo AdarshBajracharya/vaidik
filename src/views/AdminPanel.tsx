@@ -62,8 +62,6 @@ const eventCategories = [
 
 const photoCategories = [
 
-  'Campus',
-
   'Classroom',
 
   'Events',
@@ -122,7 +120,7 @@ const blankPhoto = () => ({
 
   title: '',
 
-  category: 'Campus',
+  category: 'Classroom',
 
   image: '',
 

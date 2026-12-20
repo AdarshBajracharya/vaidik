@@ -12,6 +12,11 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenEnquiry }) => {
   const handleNav = (page: PageId) => {
+    if (page === 'preschool') {
+      window.open('https://eurostarschool.edu.np/', '_blank');
+      return;
+    }
+
     onNavigate(page);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };

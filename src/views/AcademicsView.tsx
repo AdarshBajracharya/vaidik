@@ -130,7 +130,7 @@ export const AcademicsView: React.FC<AcademicsViewProps> = ({ onNavigate, onOpen
             <div className="lg:col-span-5">
               <div className="aspect-4/3 rounded-sm overflow-hidden border border-slate-200 shadow-sm">
                 <img
-                  src=""
+                  src="students-engaged.jpeg"
                   alt="Students engaged in purposeful academic study"
                   className="w-full h-full object-cover"
                 />

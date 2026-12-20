@@ -43,7 +43,7 @@ export const CHAIRMAN_INFO = {
   title: 'Founder and Chairman',
   institution: 'Vaidik Vidyapeeth',
   location: 'Gothatar, Kathmandu',
-  photo: '/chairman.jpg',
+  photo: '/chairman.jpeg',
   shortQuote:
     'At Vaidik Vidyapeeth, we believe that education extends far beyond textbooks and examinations. Our responsibility is to help students develop curiosity, confidence, discipline and compassion while providing them with a strong academic foundation. Through the partnership of teachers, students and parents, we aim to create an environment where every learner feels supported and inspired to succeed.',
   fullMessage: [
@@ -99,7 +99,7 @@ export const FACILITIES_DATA: FacilityItem[] = [
     description:
       'A quiet, sunlit learning commons housing an extensive collection of academic texts, literature, reference books, periodicals, and quiet reading desks to foster early reading habits.',
     iconName: 'Library',
-    image: '',
+    image: 'library.jpeg',
     highlights: ['Curated fiction and non-fiction', 'Quiet study cubicles', 'Digital reading resources', 'Weekly guided library hours'],
   },
   {
@@ -119,7 +119,7 @@ export const FACILITIES_DATA: FacilityItem[] = [
     description:
       'Spacious, well-ventilated classrooms with ergonomic seating, ample natural lighting, and modern display boards designed to facilitate collaborative learning and focused study.',
     iconName: 'Chalkboard',
-    image: '',
+    image: 'class.jpeg',
     highlights: ['Ventilated and naturally lit spaces', 'Interactive teaching displays', 'Ergonomic age-appropriate furniture', 'Optimal student-teacher ratio'],
   },
   {
@@ -129,7 +129,7 @@ export const FACILITIES_DATA: FacilityItem[] = [
     description:
       'A dedicated on-School first-aid unit with clean rest beds, emergency medical supplies, and trained personnel to attend to student health concerns immediately.',
     iconName: 'Stethoscope',
-    image: '',
+    image: 'infirmary.jpeg',
     highlights: ['Trained first-aid staff on duty', 'Clean emergency rest stations', 'Regular health screening records', 'Immediate parental notification protocol'],
   },
   {
